@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b1020" />
+  <title>Happy Teacher’s Day — From Yeshaswi Singh</title>
+  <meta name="description" content="A fancy, fully responsive one‑page Teacher’s Day greeting crafted by Yeshaswi Singh." />
+  <meta property="og:title" content="Happy Teacher’s Day — From Yeshaswi Singh" />
+  <meta property="og:description" content="A fancy, fully responsive one‑page Teacher’s Day greeting crafted by Yeshaswi Singh." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVQImWNgoD9gDwAB/wGkR1s1WQAAAABJRU5ErkJggg==" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg1:#111827; /* slate-900 */
+      --bg2:#0ea5e9; /* sky-500 */
+      --bg3:#8b5cf6; /* violet-500 */
+      --text:#e5e7eb; /* slate-200 */
+      --muted:#cbd5e1; /* slate-300 */
+      --glass:rgba(255,255,255,.08);
+      --border:rgba(255,255,255,.14);
+      --accent:#f59e0b; /* amber-500 */
+      --success:#22c55e;
+      --danger:#ef4444;
+      --shadow:0 20px 40px rgba(0,0,0,.35);
+      --radius:28px;
+    }
+    *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+    html,body{height:100%}
+    body{
+      margin:0; color:var(--text); font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,'Helvetica Neue',Arial;
+      background:
+        radial-gradient(80% 60% at 50% -10%, rgba(255,255,255,.06), transparent 60%),
+        linear-gradient(135deg, var(--bg2), var(--bg3));
+      background-attachment: fixed;
+      overflow-x:hidden;
+    }
+    .gradient-overlay{position:fixed;inset:0;pointer-events:none;background:linear-gradient(180deg, transparent 0%, rgba(0,0,0,.25) 70%, rgba(0,0,0,.6) 100%);z-index:0}
+
+    /* Animated aurora ribbons */
+    .aurora{position:fixed;inset:-20% -10% auto -10%;height:70vh;filter:blur(40px);opacity:.45;z-index:0}
+    .a1,.a2,.a3{position:absolute;inset:0;border-radius:50%;mix-blend-multiply}
+    .a1{background:conic-gradient(from 0deg, #22d3ee, #60a5fa, #34d399, #a78bfa, #f472b6, #22d3ee);animation:spin 28s linear infinite}
+    .a2{background:radial-gradient(closest-side, #fcd34d, transparent 60%);transform:translateX(-25%) translateY(10%);}
+    .a3{background:radial-gradient(closest-side, #f472b6, transparent 60%);transform:translateX(35%) translateY(-10%);}
+    @keyframes spin{to{transform:rotate(360deg)}}
+
+    header{position:sticky;top:0;z-index:10;backdrop-filter:saturate(1.4) blur(10px);background:linear-gradient(to bottom, rgba(10,12,24,.75), rgba(10,12,24,.0));border-bottom:1px solid var(--border)}
+    .nav{max-width:1200px;margin:0 auto;padding:14px 18px;display:flex;align-items:center;gap:12px}
+    .brand{display:flex;align-items:center;gap:10px}
+    .badge{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--glass);box-shadow:var(--shadow)}
+    .brand-title{font-weight:800;letter-spacing:.3px}
+    .spacer{flex:1}
+    .nav-links{display:none;gap:16px;opacity:.9}
+    @media(min-width:900px){.nav-links{display:flex}}
+
+    .container{max-width:1200px;margin:0 auto;padding:18px 18px 120px;position:relative;z-index:1}
+
+    /* HERO */
+    .hero{display:grid;gap:18px;align-items:center;text-align:center;padding-top:14px}
+    @media(min-width:900px){
+      .hero{grid-template-columns:1.2fr .8fr;text-align:left;min-height:70vh}
+    }
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:999px;background:var(--glass);border:1px solid var(--border);font-size:13px}
+    .headline{font-weight:800;line-height:1.05;letter-spacing:.2px;font-size:clamp(32px,7vw,66px);margin:4px 0}
+    .tag{font-family:"Dancing Script",cursive;font-size:clamp(24px,6vw,40px);color:#fff;opacity:.95}
+    .lead{opacity:.95;font-size:clamp(14px,3.6vw,18px);max-width:60ch}
+
+    .hero-card{margin:6px auto 0;max-width:720px;background:linear-gradient(145deg, rgba(255,255,255,.12), rgba(255,255,255,.06));border:1px solid var(--border);
+      border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}
+
+    /* CTA */
+    .cta{display:grid;gap:12px;margin-top:14px;grid-auto-flow:row}
+    .btn{appearance:none;border:0;cursor:pointer;padding:14px 18px;border-radius:16px;font-weight:800;font-size:16px;color:#0b1220;
+      background:linear-gradient(180deg,#fff,#e5e7eb);box-shadow:0 14px 28px rgba(0,0,0,.35);transition:transform .15s ease, box-shadow .2s, filter .2s}
+    .btn:active{transform:translateY(1px)}
+    .btn-ghost{background:transparent;color:#fff;border:1px solid var(--border)}
+    @media(min-width:760px){.cta{grid-auto-flow:column;justify-content:flex-start}}
+    @media(hover:hover){.btn:hover{transform:translateY(-1px);box-shadow:0 18px 36px rgba(0,0,0,.4)}}
+
+    /* FEATURES / REASONS */
+    .grid{display:grid;gap:14px;margin-top:18px}
+    .card{background:linear-gradient(145deg, rgba(255,255,255,.10), rgba(255,255,255,.06));border:1px solid var(--border);
+      border-radius:24px;padding:18px;box-shadow:var(--shadow)}
+    .feat{display:grid;gap:10px}
+    .feat li{list-style:none;display:flex;align-items:center;gap:10px;background:rgba(0,0,0,.2);padding:10px 12px;border-radius:14px}
+    .dot{width:8px;height:8px;border-radius:999px;background:var(--accent)}
+    @media(min-width:760px){.grid{grid-template-columns:repeat(12,1fr)} .span-7{grid-column:span 7} .span-5{grid-column:span 5}}
+
+    /* MARQUEE */
+    .marquee{overflow:hidden;white-space:nowrap;border:1px solid var(--border);border-radius:999px;background:var(--glass);margin:18px 0}
+    .marquee-track{display:inline-block;padding:10px 0;animation:scroll 22s linear infinite}
+    .marquee b{margin:0 18px;opacity:.95}
+    @keyframes scroll{to{transform:translateX(-50%)}}
+
+    /* GALLERY (CSS masonry-ish) */
+    .gallery{column-count:2;column-gap:12px}
+    .gallery img{width:100%;border-radius:16px;margin:0 0 12px;display:block;border:1px solid var(--border);box-shadow:0 12px 22px rgba(0,0,0,.35)}
+    @media(min-width:760px){.gallery{column-count:3}}
+    @media(min-width:1100px){.gallery{column-count:4}}
+
+    /* FOOTER */
+    footer{margin-top:28px;text-align:center;opacity:.9}
+
+    /* FLOATERS & CONFETTI */
+    .confetti{position:fixed;inset:0;pointer-events:none;z-index:9}
+
+    /* Reduced motion */
+    @media (prefers-reduced-motion:reduce){
+      .marquee-track{animation:none}
+      .a1{animation:none}
+    }
+  </style>
+</head>
+<body>
+  <div class="aurora" aria-hidden="true">
+    <div class="a1"></div>
+    <div class="a2"></div>
+    <div class="a3"></div>
+  </div>
+  <div class="gradient-overlay" aria-hidden="true"></div>
+
+  <header>
+    <nav class="nav">
+      <div class="brand">
+        <span class="badge">🎓</span>
+        <div>
+          <div class="brand-title">Teacher’s Day</div>
+          <small style="opacity:.8">From Yeshaswi Singh</small>
+        </div>
+      </div>
+      <div class="spacer"></div>
+      <div class="nav-links">
+        <a href="#message" style="color:var(--muted);text-decoration:none">Message</a>
+        <a href="#reasons" style="color:var(--muted);text-decoration:none">Why You’re Special</a>
+        <a href="#gallery" style="color:var(--muted);text-decoration:none">Memories</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- HERO -->
+    <section class="hero" id="top" aria-label="Hero">
+      <div>
+        <span class="eyebrow">5 September • Celebrating our guiding light</span>
+        <h1 class="headline">Happy Teacher’s Day! ✨</h1>
+        <div class="tag">“You didn’t just teach us — you lit the spark that shows who we can become.”</div>
+        <p class="lead">From the bottom of my heart, thank you for your patience, wisdom, and unwavering belief in your students. Your classroom is where futures begin.</p>
+        <div class="cta">
+          <button class="btn" id="shareBtn">Share this page</button>
+          <button class="btn btn-ghost" id="waBtn">Send a thank‑you on WhatsApp</button>
+        </div>
+      </div>
+      <div class="hero-card" id="message">
+        <p style="margin:0 0 6px;opacity:.95">A message from</p>
+        <h3 style="margin:.2rem 0 0;font-weight:800">Yeshaswi Singh</h3>
+        <p style="margin:.6rem 0 0">Dear Teacher, your kindness makes knowledge feel like an invitation, not an instruction. You inspire us to aim higher, every day.</p>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <b>Inspiring</b> • <b>Patient</b> • <b>Kind</b> • <b>Guiding</b> • <b>Encouraging</b> • <b>Supportive</b> • <b>Visionary</b> • <b>Dedicated</b> • <b>Inspiring</b> • <b>Patient</b> • <b>Kind</b> • <b>Guiding</b> • <b>Encouraging</b> • <b>Supportive</b> • <b>Visionary</b> • <b>Dedicated</b>
+      </div>
+    </div>
+
+    <!-- REASONS / FEATURES -->
+    <section class="grid" id="reasons" aria-label="Reasons">
+      <div class="card span-7">
+        <h2 style="margin-top:0">Why you’re the best</h2>
+        <ul class="feat" style="margin:12px 0 0;padding:0">
+          <li><span class="dot"></span> You make learning feel magical.
+          </li>
+          <li><span class="dot"></span> You guide with kindness and clarity.
+          </li>
+          <li><span class="dot"></span> You inspire us to aim higher, every day.
+          </li>
+        </ul>
+      </div>
+      <div class="card span-5">
+        <h2 style="margin-top:0">A wish for you</h2>
+        <p style="opacity:.95">May your days be filled with the same light you bring to ours. Thank you for believing in us even when we stumble — your belief becomes our courage.</p>
+      </div>
+    </section>
+
+    <!-- GALLERY (optional placeholders) -->
+    <section class="card" id="gallery" aria-label="Memories" style="margin-top:18px">
+      <h2 style="margin-top:0">Class Memories</h2>
+      <p style="margin-top:0;opacity:.85">(Add photos later — works beautifully on phone, tablet, or laptop.)</p>
+      <div class="gallery">
+        <img alt="Memory 1" src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?q=80&w=1200&auto=format&fit=crop"/>
+        <img alt="Memory 2" src="https://images.unsplash.com/photo-1513258496099-48168024aec0?q=80&w=1200&auto=format&fit=crop"/>
+        <img alt="Memory 3" src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?q=80&w=1200&auto=format&fit=crop"/>
+        <img alt="Memory 4" src="https://images.unsplash.com/photo-1532153955177-f59af40d6472?q=80&w=1200&auto=format&fit=crop"/>
+      </div>
+    </section>
+
+    <footer>
+      <p>Made with respect and gratitude • © <span id="yr"></span> Yeshaswi Singh</p>
+    </footer>
+  </main>
+
+  <canvas class="confetti" id="confetti" aria-hidden="true"></canvas>
+
+  <script>
+    // Year
+    document.getElementById('yr').textContent = new Date().getFullYear();
+
+    // Personalize teacher name via URL: ?teacher=Anjali%20Ma'am
+    const params = new URLSearchParams(location.search);
+    const tname = params.get('teacher');
+    if(tname){
+      document.title = `Happy Teacher’s Day — For ${tname}`;
+      const heroTag = document.querySelector('.tag');
+      heroTag.textContent = `For ${tname}: You didn’t just teach us — you lit the spark that shows who we can become.`;
+    }
+
+    // WhatsApp share
+    const waBtn = document.getElementById('waBtn');
+    const baseMsg = `Happy Teacher’s Day! You didn’t just teach us — you lit the spark that shows who we can become. — Yeshaswi Singh`;
+    waBtn.addEventListener('click', ()=>{
+      const url = 'https://wa.me/?text=' + encodeURIComponent(baseMsg + '\n' + window.location.href);
+      window.open(url,'_blank');
+      confettiBurst();
+    });
+
+    // Web Share API
+    const shareBtn = document.getElementById('shareBtn');
+    shareBtn.addEventListener('click', async ()=>{
+      confettiBurst();
+      try{
+        if(navigator.share){
+          await navigator.share({title:document.title,text:baseMsg,url:location.href});
+        }else{
+          await navigator.clipboard?.writeText(location.href);
+          shareBtn.textContent = 'Link copied!';
+          setTimeout(()=>shareBtn.textContent='Share this page',1400);
+        }
+      }catch(e){}
+    });
+
+    // Confetti
+    const cvs = document.getElementById('confetti');
+    const ctx = cvs.getContext('2d');
+    let pieces=[]; let W=0,H=0; let raf;
+    function resize(){ W = cvs.width = innerWidth; H = cvs.height = innerHeight }
+    addEventListener('resize', resize, {passive:true}); resize();
+
+    function spawn(n=140){
+      for(let i=0;i<n;i++){
+        pieces.push({
+          x: Math.random()*W,
+          y: -20 - Math.random()*40,
+          w: 6+Math.random()*6,
+          h: 10+Math.random()*8,
+          vy: 2+Math.random()*3,
+          vx: (Math.random()-.5)*1.6,
+          rot: Math.random()*Math.PI,
+          vr: (Math.random()-.5)*0.15,
+          col: `hsl(${Math.random()*360},90%,60%)`
+        });
+      }
+    }
+
+    function draw(){
+      ctx.clearRect(0,0,W,H);
+      for(const p of pieces){
+        p.y += p.vy; p.x += p.vx; p.rot += p.vr;
+        ctx.save(); ctx.translate(p.x,p.y); ctx.rotate(p.rot);
+        ctx.fillStyle = p.col; ctx.fillRect(-p.w/2,-p.h/2,p.w,p.h);
+        ctx.restore();
+      }
+      pieces = pieces.filter(p=>p.y<H+30);
+      raf = requestAnimationFrame(draw);
+    }
+
+    function confettiBurst(){
+      spawn(180);
+      if(!raf) draw();
+      setTimeout(()=>{cancelAnimationFrame(raf); raf=null;}, 3200);
+    }
+
+    // auto confetti on load
+    addEventListener('load', ()=>setTimeout(confettiBurst, 600));
+  </script>
+</body>
+</html>
